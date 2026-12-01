@@ -1,0 +1,3648 @@
+{
+ "metadata": {
+  "record": "DroneFinding",
+  "schema_version": "0.3.0",
+  "synthetic": true,
+  "source": "joint dashboard practice (invented), tools/make_hatay_practice_roads.py",
+  "license": "Invented results CC0",
+  "note": "INVENTED road results for practice, on streets the open Help.NGO photo maps show. Not findings about the real streets.",
+  "maps": [
+   {
+    "map": "hatay_mansurlu",
+    "streets": 5,
+    "shift_m": [
+     -1.5,
+     -6.0
+    ],
+    "from_streets": 5,
+    "bounds": [
+     36.229427,
+     36.218689,
+     36.234767,
+     36.223587
+    ],
+    "pictures_from_fitted_map": 5,
+    "flight": {
+     "drone": "Practice drone 5",
+     "take_off": "2023-02-09T16:15:00Z",
+     "landed": "2023-02-09T16:29:14Z",
+     "judged_from": "2023-02-09T16:39:14Z",
+     "judged_to": "2023-02-09T16:49:14Z"
+    }
+   },
+   {
+    "map": "hatay_narlica",
+    "streets": 2,
+    "shift_m": [
+     0.0,
+     0.0
+    ],
+    "from_streets": 2,
+    "bounds": [
+     36.207601,
+     36.221968,
+     36.211371,
+     36.226685
+    ],
+    "pictures_from_fitted_map": 2,
+    "flight": {
+     "drone": "Practice drone 4",
+     "take_off": "2023-02-09T16:10:00Z",
+     "landed": "2023-02-09T16:20:38Z",
+     "judged_from": "2023-02-09T16:30:38Z",
+     "judged_to": "2023-02-09T16:40:38Z"
+    }
+   },
+   {
+    "map": "hatay_narlica_ortaokulu_middle_school_merkez",
+    "streets": 4,
+    "shift_m": [
+     4.5,
+     -10.5
+    ],
+    "from_streets": 4,
+    "bounds": [
+     36.208208,
+     36.225072,
+     36.210918,
+     36.228533
+    ],
+    "pictures_from_fitted_map": 4,
+    "flight": {
+     "drone": "Practice drone 3",
+     "take_off": "2023-02-09T16:05:00Z",
+     "landed": "2023-02-09T16:11:18Z",
+     "judged_from": "2023-02-09T16:21:18Z",
+     "judged_to": "2023-02-09T16:31:18Z"
+    }
+   },
+   {
+    "map": "hatay_t_rkiye_flight_1",
+    "streets": 50,
+    "shift_m": [
+     -13.5,
+     -5.2
+    ],
+    "from_streets": 36,
+    "bounds": [
+     36.192824,
+     36.22398,
+     36.206029,
+     36.233711
+    ],
+    "pictures_from_fitted_map": 50,
+    "flight": {
+     "drone": "Practice drone 2",
+     "take_off": "2023-02-09T16:00:00Z",
+     "landed": "2023-02-09T17:02:23Z",
+     "judged_from": "2023-02-09T17:12:23Z",
+     "judged_to": "2023-02-09T17:22:23Z"
+    }
+   },
+   {
+    "map": "hatay_turinclu_akdeniz_mah_armutlu_mah",
+    "streets": 61,
+    "shift_m": [
+     -4.5,
+     1.5
+    ],
+    "from_streets": 61,
+    "bounds": [
+     36.142957,
+     36.192685,
+     36.15092,
+     36.19543
+    ],
+    "pictures_from_fitted_map": 61,
+    "flight": {
+     "drone": "Practice drone 1",
+     "take_off": "2023-02-09T15:55:00Z",
+     "landed": "2023-02-09T16:08:11Z",
+     "judged_from": "2023-02-09T16:18:11Z",
+     "judged_to": "2023-02-09T16:28:11Z"
+    }
+   }
+  ],
+  "flights_note": "Each photo map has an invented practice mapping flight (tools/make_hatay_practice_flights.py); a street's result counts from when it is judged after that flight, or earlier if a drone team passes."
+ },
+ "records": [
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-1177737387-2232081480",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19759,
+    "lat": 36.22829,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:20:45Z",
+   "received_at": "2023-02-09T17:20:45Z",
+   "fetched_at": "2023-02-09T17:20:45Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-1177737387-2232081480"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-1177739983-2232081490",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20302,
+    "lat": 36.22849,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:19:56Z",
+   "received_at": "2023-02-09T17:19:56Z",
+   "fetched_at": "2023-02-09T17:19:56Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-1177739983-2232081490"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-1177741304-2232081476",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19803,
+    "lat": 36.22815,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:21:09Z",
+   "received_at": "2023-02-09T17:21:09Z",
+   "fetched_at": "2023-02-09T17:21:09Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-1177741304-2232081476"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-13664604819-2232081492",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19689,
+    "lat": 36.22868,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:17:04Z",
+   "received_at": "2023-02-09T17:17:04Z",
+   "fetched_at": "2023-02-09T17:17:04Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-13664604819-2232081492"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081470-1177741304",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19879,
+    "lat": 36.22813,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:21:21Z",
+   "received_at": "2023-02-09T17:21:21Z",
+   "fetched_at": "2023-02-09T17:21:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081470-1177741304"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081476-1177737387",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19764,
+    "lat": 36.22826,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:20:57Z",
+   "received_at": "2023-02-09T17:20:57Z",
+   "fetched_at": "2023-02-09T17:20:57Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081476-1177737387"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081479-2232081470",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.1993,
+    "lat": 36.22814,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:21:34Z",
+   "received_at": "2023-02-09T17:21:34Z",
+   "fetched_at": "2023-02-09T17:21:34Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081479-2232081470"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081480-13664604819",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19713,
+    "lat": 36.22855,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:17:16Z",
+   "received_at": "2023-02-09T17:17:16Z",
+   "fetched_at": "2023-02-09T17:17:16Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081480-13664604819"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081481-2232081479",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.20022,
+    "lat": 36.22828,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 3.1,
+   "summary": "Practice: rubble leaves 3.1 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:21:46Z",
+   "received_at": "2023-02-09T17:21:46Z",
+   "fetched_at": "2023-02-09T17:21:46Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081481-2232081479"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081483-2234122748",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.20079,
+    "lat": 36.22837,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 3.4,
+   "summary": "Practice: rubble leaves 3.4 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:18:30Z",
+   "received_at": "2023-02-09T17:18:30Z",
+   "fetched_at": "2023-02-09T17:18:30Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081483-2234122748"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081486-2234122795",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20125,
+    "lat": 36.22847,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:18:54Z",
+   "received_at": "2023-02-09T17:18:54Z",
+   "fetched_at": "2023-02-09T17:18:54Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081486-2234122795"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081488-2234122808",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20169,
+    "lat": 36.22852,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:19:19Z",
+   "received_at": "2023-02-09T17:19:19Z",
+   "fetched_at": "2023-02-09T17:19:19Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081488-2234122808"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081490-2232081488",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20214,
+    "lat": 36.22858,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:19:43Z",
+   "received_at": "2023-02-09T17:19:43Z",
+   "fetched_at": "2023-02-09T17:19:43Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081490-2232081488"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2232081492-1177738356",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19642,
+    "lat": 36.22898,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:16:15Z",
+   "received_at": "2023-02-09T17:16:15Z",
+   "fetched_at": "2023-02-09T17:16:15Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2232081492-1177738356"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2234122748-2232081481",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20074,
+    "lat": 36.22836,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:18:18Z",
+   "received_at": "2023-02-09T17:18:18Z",
+   "fetched_at": "2023-02-09T17:18:18Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2234122748-2232081481"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2234122795-2232081483",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20092,
+    "lat": 36.2284,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:18:42Z",
+   "received_at": "2023-02-09T17:18:42Z",
+   "fetched_at": "2023-02-09T17:18:42Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2234122795-2232081483"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102018892-2234122808-2232081486",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20135,
+    "lat": 36.22848,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:19:07Z",
+   "received_at": "2023-02-09T17:19:07Z",
+   "fetched_at": "2023-02-09T17:19:07Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102018892-2234122808-2232081486"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102164999-1179140795-1179140052",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14712,
+    "lat": 36.1951,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": 2.8,
+   "summary": "Practice: rubble leaves 2.8 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:19:31Z",
+   "received_at": "2023-02-09T16:19:31Z",
+   "fetched_at": "2023-02-09T16:19:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-102164999-1179140795-1179140052"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165071-10647435179-3706466953",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14635,
+    "lat": 36.19517,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:18:51Z",
+   "received_at": "2023-02-09T16:18:51Z",
+   "fetched_at": "2023-02-09T16:18:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165071-10647435179-3706466953"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165071-1179140374-10647435179",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14669,
+    "lat": 36.19518,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:19:01Z",
+   "received_at": "2023-02-09T16:19:01Z",
+   "fetched_at": "2023-02-09T16:19:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165071-1179140374-10647435179"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165074-158756525-2234588816",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14954,
+    "lat": 36.19349,
+    "label": "Şükrü Güçlü Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:26:51Z",
+   "received_at": "2023-02-09T16:26:51Z",
+   "fetched_at": "2023-02-09T16:26:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165074-158756525-2234588816"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-10633897094-2232070950",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19483,
+    "lat": 36.22736,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:22:23Z",
+   "received_at": "2023-02-09T17:22:23Z",
+   "fetched_at": "2023-02-09T17:22:23Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-10633897094-2232070950"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-1177738356-2232070979",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19619,
+    "lat": 36.229,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:15:51Z",
+   "received_at": "2023-02-09T17:15:51Z",
+   "fetched_at": "2023-02-09T17:15:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-1177738356-2232070979"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-1179140411-2232070994",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19744,
+    "lat": 36.23004,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:14:00Z",
+   "received_at": "2023-02-09T17:14:00Z",
+   "fetched_at": "2023-02-09T17:14:00Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-1179140411-2232070994"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-1179140532-2149375898",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20008,
+    "lat": 36.23192,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:12:35Z",
+   "received_at": "2023-02-09T17:12:35Z",
+   "fetched_at": "2023-02-09T17:12:35Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-1179140532-2149375898"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-13664604824-1177738356",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1963,
+    "lat": 36.22909,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:16:03Z",
+   "received_at": "2023-02-09T17:16:03Z",
+   "fetched_at": "2023-02-09T17:16:03Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-13664604824-1177738356"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-2149375898-2234174054",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19986,
+    "lat": 36.23177,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:12:23Z",
+   "received_at": "2023-02-09T17:12:23Z",
+   "fetched_at": "2023-02-09T17:12:23Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-2149375898-2234174054"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-2232070979-2232081482",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19576,
+    "lat": 36.22859,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:16:52Z",
+   "received_at": "2023-02-09T17:16:52Z",
+   "fetched_at": "2023-02-09T17:16:52Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-2232070979-2232081482"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-2232070994-13664604824",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19661,
+    "lat": 36.22935,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:14:49Z",
+   "received_at": "2023-02-09T17:14:49Z",
+   "fetched_at": "2023-02-09T17:14:49Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-2232070994-13664604824"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-2232081482-10633897094",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19545,
+    "lat": 36.22824,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:20:32Z",
+   "received_at": "2023-02-09T17:20:32Z",
+   "fetched_at": "2023-02-09T17:20:32Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-2232081482-10633897094"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-2234174046-717656790",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19847,
+    "lat": 36.23095,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:12:59Z",
+   "received_at": "2023-02-09T17:12:59Z",
+   "fetched_at": "2023-02-09T17:12:59Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-2234174046-717656790"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-2234174054-2234174046",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.19911,
+    "lat": 36.23135,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:12:47Z",
+   "received_at": "2023-02-09T17:12:47Z",
+   "fetched_at": "2023-02-09T17:12:47Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-2234174054-2234174046"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165077-717656790-1179140411",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1977,
+    "lat": 36.23026,
+    "label": "Antakya Reyhanlı Yolu Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:13:36Z",
+   "received_at": "2023-02-09T17:13:36Z",
+   "fetched_at": "2023-02-09T17:13:36Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165077-717656790-1179140411"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-102165090-158756524-1179140795",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14632,
+    "lat": 36.19509,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:18:41Z",
+   "received_at": "2023-02-09T16:18:41Z",
+   "fetched_at": "2023-02-09T16:18:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-102165090-158756524-1179140795"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1058275943-1179140616-6025635214",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1485,
+    "lat": 36.19459,
+    "label": "Şükrü Güçlü Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:22:41Z",
+   "received_at": "2023-02-09T16:22:41Z",
+   "fetched_at": "2023-02-09T16:22:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-1058275943-1179140616-6025635214"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1058275944-9724411253-158756525",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14834,
+    "lat": 36.19466,
+    "label": "Şükrü Güçlü Bulvarı "
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:22:31Z",
+   "received_at": "2023-02-09T16:22:31Z",
+   "fetched_at": "2023-02-09T16:22:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1058275944-9724411253-158756525"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1139718201-10621396768-10629532389",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.23239,
+    "lat": 36.21982,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:46:44Z",
+   "received_at": "2023-02-09T16:46:44Z",
+   "fetched_at": "2023-02-09T16:46:44Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_mansurlu\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-1139718201-10621396768-10629532389"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1139718201-10621396773-10621396768",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.23313,
+    "lat": 36.21977,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:49:14Z",
+   "received_at": "2023-02-09T16:49:14Z",
+   "fetched_at": "2023-02-09T16:49:14Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_mansurlu\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1139718201-10621396773-10621396768"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1139718201-10629532389-3082489744",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.23211,
+    "lat": 36.21981,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:44:14Z",
+   "received_at": "2023-02-09T16:44:14Z",
+   "fetched_at": "2023-02-09T16:44:14Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_mansurlu\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1139718201-10629532389-3082489744"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1139718717-2234605396-10621401082",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14758,
+    "lat": 36.19427,
+    "label": "Yeni 3 Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:25:11Z",
+   "received_at": "2023-02-09T16:25:11Z",
+   "fetched_at": "2023-02-09T16:25:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1139718717-2234605396-10621401082"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1139759375-10621397036-10621691211",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.23124,
+    "lat": 36.22194,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:41:44Z",
+   "received_at": "2023-02-09T16:41:44Z",
+   "fetched_at": "2023-02-09T16:41:44Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_mansurlu\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1139759375-10621397036-10621691211"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1140770075-10629419557-10629419560",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20914,
+    "lat": 36.22261,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:30:38Z",
+   "received_at": "2023-02-09T16:30:38Z",
+   "fetched_at": "2023-02-09T16:30:38Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_narlica\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1140770075-10629419557-10629419560"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1140770076-10629419561-10629419562",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20977,
+    "lat": 36.22286,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:40:38Z",
+   "received_at": "2023-02-09T16:40:38Z",
+   "fetched_at": "2023-02-09T16:40:38Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_narlica\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-1140770076-10629419561-10629419562"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-1141416473-10632845987-10632845994",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19672,
+    "lat": 36.23023,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:13:24Z",
+   "received_at": "2023-02-09T17:13:24Z",
+   "fetched_at": "2023-02-09T17:13:24Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-1141416473-10632845987-10632845994"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768489-2234122565-2234122602",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20932,
+    "lat": 36.2271,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:31:18Z",
+   "received_at": "2023-02-09T16:31:18Z",
+   "fetched_at": "2023-02-09T16:31:18Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_narlica_ortaokulu_middle_school_merkez\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213768489-2234122565-2234122602"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768489-2234122602-2234122689",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.2097,
+    "lat": 36.22807,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:38Z",
+   "received_at": "2023-02-09T16:24:38Z",
+   "fetched_at": "2023-02-09T16:24:38Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_narlica_ortaokulu_middle_school_merkez\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213768489-2234122602-2234122689"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768527-2234122565-2234122606",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.209,
+    "lat": 36.22709,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:58Z",
+   "received_at": "2023-02-09T16:27:58Z",
+   "fetched_at": "2023-02-09T16:27:58Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_narlica_ortaokulu_middle_school_merkez\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213768527-2234122565-2234122606"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768527-2234122606-2234122658",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20827,
+    "lat": 36.2279,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:18Z",
+   "received_at": "2023-02-09T16:21:18Z",
+   "fetched_at": "2023-02-09T16:21:18Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_narlica_ortaokulu_middle_school_merkez\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213768527-2234122606-2234122658"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768555-13664581976-2234122721",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20493,
+    "lat": 36.22825,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:21:58Z",
+   "received_at": "2023-02-09T17:21:58Z",
+   "fetched_at": "2023-02-09T17:21:58Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213768555-13664581976-2234122721"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768555-13664581982-13664581976",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20449,
+    "lat": 36.22831,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:20:20Z",
+   "received_at": "2023-02-09T17:20:20Z",
+   "fetched_at": "2023-02-09T17:20:20Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213768555-13664581982-13664581976"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768555-2234122721-10633880171",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20537,
+    "lat": 36.2283,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:22:10Z",
+   "received_at": "2023-02-09T17:22:10Z",
+   "fetched_at": "2023-02-09T17:22:10Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213768555-2234122721-10633880171"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768555-2234122808-2234122847",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20196,
+    "lat": 36.22868,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:19:31Z",
+   "received_at": "2023-02-09T17:19:31Z",
+   "fetched_at": "2023-02-09T17:19:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213768555-2234122808-2234122847"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213768555-2234122847-13664581982",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20313,
+    "lat": 36.22873,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:20:08Z",
+   "received_at": "2023-02-09T17:20:08Z",
+   "fetched_at": "2023-02-09T17:20:08Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213768555-2234122847-13664581982"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814564-2234462510-2234462499",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.15009,
+    "lat": 36.19386,
+    "label": "1575. Sokak"
+   },
+   "free_width_m": 3.1,
+   "summary": "Practice: rubble leaves 3.1 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:21Z",
+   "received_at": "2023-02-09T16:27:21Z",
+   "fetched_at": "2023-02-09T16:27:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-213814564-2234462510-2234462499"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814573-2234462510-2234462497",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14926,
+    "lat": 36.19388,
+    "label": "2. Nergis Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:25:31Z",
+   "received_at": "2023-02-09T16:25:31Z",
+   "fetched_at": "2023-02-09T16:25:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213814573-2234462510-2234462497"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814573-2234462525-2234462510",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14973,
+    "lat": 36.19416,
+    "label": "2. Nergis Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:25:41Z",
+   "received_at": "2023-02-09T16:25:41Z",
+   "fetched_at": "2023-02-09T16:25:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213814573-2234462525-2234462510"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814587-2234462544-1179140616",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14939,
+    "lat": 36.19451,
+    "label": "1554. Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:22:51Z",
+   "received_at": "2023-02-09T16:22:51Z",
+   "fetched_at": "2023-02-09T16:22:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213814587-2234462544-1179140616"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814598-2234462499-2234462489",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14997,
+    "lat": 36.19378,
+    "label": "1555. Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:11Z",
+   "received_at": "2023-02-09T16:27:11Z",
+   "fetched_at": "2023-02-09T16:27:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213814598-2234462499-2234462489"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814598-2234462506-2234462499",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.15009,
+    "lat": 36.19386,
+    "label": "1555. Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:31Z",
+   "received_at": "2023-02-09T16:27:31Z",
+   "fetched_at": "2023-02-09T16:27:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213814598-2234462506-2234462499"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814599-2234462525-2234462537",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.15049,
+    "lat": 36.19467,
+    "label": "2. Nergis Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:23:11Z",
+   "received_at": "2023-02-09T16:23:11Z",
+   "fetched_at": "2023-02-09T16:23:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213814599-2234462525-2234462537"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814609-2234462525-2234462506",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.15048,
+    "lat": 36.19411,
+    "label": "1553. Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:25:51Z",
+   "received_at": "2023-02-09T16:25:51Z",
+   "fetched_at": "2023-02-09T16:25:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213814609-2234462525-2234462506"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213814609-2234462544-2234462525",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.15015,
+    "lat": 36.19443,
+    "label": "1553. Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:23:01Z",
+   "received_at": "2023-02-09T16:23:01Z",
+   "fetched_at": "2023-02-09T16:23:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213814609-2234462544-2234462525"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213825583-2234588819-2234588915",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1462,
+    "lat": 36.19432,
+    "label": "Uğur Mumcu 5 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:41Z",
+   "received_at": "2023-02-09T16:24:41Z",
+   "fetched_at": "2023-02-09T16:24:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213825583-2234588819-2234588915"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829068-2234588833-2234588813",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14464,
+    "lat": 36.19296,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:28:11Z",
+   "received_at": "2023-02-09T16:28:11Z",
+   "fetched_at": "2023-02-09T16:28:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213829068-2234588833-2234588813"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829068-2234588862-2234588833",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14502,
+    "lat": 36.19378,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 2.6,
+   "summary": "Practice: rubble leaves 2.6 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:26:11Z",
+   "received_at": "2023-02-09T16:26:11Z",
+   "fetched_at": "2023-02-09T16:26:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-213829068-2234588862-2234588833"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829068-2234588873-2234588862",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14511,
+    "lat": 36.19388,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:31Z",
+   "received_at": "2023-02-09T16:24:31Z",
+   "fetched_at": "2023-02-09T16:24:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829068-2234588873-2234588862"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829068-2234588882-2234588873",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14498,
+    "lat": 36.19391,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:01Z",
+   "received_at": "2023-02-09T16:24:01Z",
+   "fetched_at": "2023-02-09T16:24:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829068-2234588882-2234588873"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829068-2234588902-2234588882",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14504,
+    "lat": 36.19459,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:20:51Z",
+   "received_at": "2023-02-09T16:20:51Z",
+   "fetched_at": "2023-02-09T16:20:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829068-2234588902-2234588882"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829068-2234588927-2234588902",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14505,
+    "lat": 36.19466,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:01Z",
+   "received_at": "2023-02-09T16:21:01Z",
+   "fetched_at": "2023-02-09T16:21:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829068-2234588927-2234588902"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829071-2234588864-2234588822",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14451,
+    "lat": 36.19376,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:26:01Z",
+   "received_at": "2023-02-09T16:26:01Z",
+   "fetched_at": "2023-02-09T16:26:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213829071-2234588864-2234588822"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829077-2234588822-2234588813",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14439,
+    "lat": 36.19305,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:41Z",
+   "received_at": "2023-02-09T16:27:41Z",
+   "fetched_at": "2023-02-09T16:27:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829077-2234588822-2234588813"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829079-2234588888-2234588882",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14501,
+    "lat": 36.19424,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:21Z",
+   "received_at": "2023-02-09T16:24:21Z",
+   "fetched_at": "2023-02-09T16:24:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829079-2234588888-2234588882"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829085-2234588833-2234588819",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14526,
+    "lat": 36.19322,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:51Z",
+   "received_at": "2023-02-09T16:27:51Z",
+   "fetched_at": "2023-02-09T16:27:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829085-2234588833-2234588819"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829098-2234588862-2234588906",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14534,
+    "lat": 36.19437,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:21Z",
+   "received_at": "2023-02-09T16:21:21Z",
+   "fetched_at": "2023-02-09T16:21:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829098-2234588862-2234588906"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829102-2234588864-2234588873",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14498,
+    "lat": 36.19391,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:11Z",
+   "received_at": "2023-02-09T16:24:11Z",
+   "fetched_at": "2023-02-09T16:24:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829102-2234588864-2234588873"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829102-2234588875-2234588864",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14476,
+    "lat": 36.19392,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:23:51Z",
+   "received_at": "2023-02-09T16:23:51Z",
+   "fetched_at": "2023-02-09T16:23:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213829102-2234588875-2234588864"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829103-2234588884-2234588875",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14381,
+    "lat": 36.19393,
+    "label": "Unnamed road"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:23:21Z",
+   "received_at": "2023-02-09T16:23:21Z",
+   "fetched_at": "2023-02-09T16:23:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213829103-2234588884-2234588875"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829103-2234588888-2234588884",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14389,
+    "lat": 36.19424,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:23:31Z",
+   "received_at": "2023-02-09T16:23:31Z",
+   "fetched_at": "2023-02-09T16:23:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213829103-2234588888-2234588884"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213829103-2234588904-2234588888",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.1439,
+    "lat": 36.19427,
+    "label": "Unnamed road"
+   },
+   "free_width_m": 2.1,
+   "summary": "Practice: rubble leaves 2.1 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:23:41Z",
+   "received_at": "2023-02-09T16:23:41Z",
+   "fetched_at": "2023-02-09T16:23:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-213829103-2234588904-2234588888"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831098-158756525-2234605399",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14842,
+    "lat": 36.1937,
+    "label": "1623. Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:26:41Z",
+   "received_at": "2023-02-09T16:26:41Z",
+   "fetched_at": "2023-02-09T16:26:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213831098-158756525-2234605399"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831098-2234605396-10681835249",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14748,
+    "lat": 36.19328,
+    "label": "1623. Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:28:01Z",
+   "received_at": "2023-02-09T16:28:01Z",
+   "fetched_at": "2023-02-09T16:28:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213831098-2234605396-10681835249"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831098-2234605399-2234605396",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14819,
+    "lat": 36.19359,
+    "label": "1623. Sokak"
+   },
+   "free_width_m": 2.3,
+   "summary": "Practice: rubble leaves 2.3 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:26:31Z",
+   "received_at": "2023-02-09T16:26:31Z",
+   "fetched_at": "2023-02-09T16:26:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-213831098-2234605399-2234605396"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831107-2234605411-2234605410",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14702,
+    "lat": 36.19393,
+    "label": "1625. Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:24:51Z",
+   "received_at": "2023-02-09T16:24:51Z",
+   "fetched_at": "2023-02-09T16:24:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213831107-2234605411-2234605410"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831126-10621401082-2234605410",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14702,
+    "lat": 36.19416,
+    "label": "1622. Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:25:01Z",
+   "received_at": "2023-02-09T16:25:01Z",
+   "fetched_at": "2023-02-09T16:25:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213831126-10621401082-2234605410"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831126-2234588922-10621401082",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14702,
+    "lat": 36.19445,
+    "label": "1622. Sokak"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:22:11Z",
+   "received_at": "2023-02-09T16:22:11Z",
+   "fetched_at": "2023-02-09T16:22:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-213831126-2234588922-10621401082"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-213831126-2234605410-2234605387",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14676,
+    "lat": 36.19353,
+    "label": "1622. Sokak"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:26:21Z",
+   "received_at": "2023-02-09T16:26:21Z",
+   "fetched_at": "2023-02-09T16:26:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-213831126-2234605410-2234605387"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-303807991-10623758779-3082474959",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.23102,
+    "lat": 36.22294,
+    "label": "Mansurlu yolu"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:39:14Z",
+   "received_at": "2023-02-09T16:39:14Z",
+   "fetched_at": "2023-02-09T16:39:14Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_mansurlu\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-303807991-10623758779-3082474959"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234122832-2234173989",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19822,
+    "lat": 36.22857,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:17:41Z",
+   "received_at": "2023-02-09T17:17:41Z",
+   "fetched_at": "2023-02-09T17:17:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234122832-2234173989"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234122909-2234173994",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19915,
+    "lat": 36.22887,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:16:27Z",
+   "received_at": "2023-02-09T17:16:27Z",
+   "fetched_at": "2023-02-09T17:16:27Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234122909-2234173994"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234122940-2234173999",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20014,
+    "lat": 36.22922,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:15:02Z",
+   "received_at": "2023-02-09T17:15:02Z",
+   "fetched_at": "2023-02-09T17:15:02Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234122940-2234173999"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234123021-2234174007",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.20116,
+    "lat": 36.22959,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": 3.2,
+   "summary": "Practice: rubble leaves 3.2 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:15:26Z",
+   "received_at": "2023-02-09T17:15:26Z",
+   "fetched_at": "2023-02-09T17:15:26Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234123021-2234174007"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234123176-2234174022",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20235,
+    "lat": 36.22989,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:14:25Z",
+   "received_at": "2023-02-09T17:14:25Z",
+   "fetched_at": "2023-02-09T17:14:25Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234123176-2234174022"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234123228-2234123176",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20294,
+    "lat": 36.23004,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:14:37Z",
+   "received_at": "2023-02-09T17:14:37Z",
+   "fetched_at": "2023-02-09T17:14:37Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234123228-2234123176"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234123346-2234123228",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.2031,
+    "lat": 36.23014,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": 2.5,
+   "summary": "Practice: rubble leaves 2.5 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:13:48Z",
+   "received_at": "2023-02-09T17:13:48Z",
+   "fetched_at": "2023-02-09T17:13:48Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234123346-2234123228"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234123447-2234123346",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.2039,
+    "lat": 36.23069,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:13:11Z",
+   "received_at": "2023-02-09T17:13:11Z",
+   "fetched_at": "2023-02-09T17:13:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234123447-2234123346"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234173989-1177737387",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19781,
+    "lat": 36.22839,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:17:29Z",
+   "received_at": "2023-02-09T17:17:29Z",
+   "fetched_at": "2023-02-09T17:17:29Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234173989-1177737387"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234173992-2234122832",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.19863,
+    "lat": 36.22868,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": 2.1,
+   "summary": "Practice: rubble leaves 2.1 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:17:53Z",
+   "received_at": "2023-02-09T17:17:53Z",
+   "fetched_at": "2023-02-09T17:17:53Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234173992-2234122832"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234173994-2234173992",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19868,
+    "lat": 36.2287,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:18:05Z",
+   "received_at": "2023-02-09T17:18:05Z",
+   "fetched_at": "2023-02-09T17:18:05Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234173994-2234173992"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234173999-2234122909",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.19977,
+    "lat": 36.2291,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:16:40Z",
+   "received_at": "2023-02-09T17:16:40Z",
+   "fetched_at": "2023-02-09T17:16:40Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234173999-2234122909"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234174007-2234122940",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.20027,
+    "lat": 36.22927,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:15:14Z",
+   "received_at": "2023-02-09T17:15:14Z",
+   "fetched_at": "2023-02-09T17:15:14Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234174007-2234122940"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234174018-2234123021",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.2012,
+    "lat": 36.2296,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:15:38Z",
+   "received_at": "2023-02-09T17:15:38Z",
+   "fetched_at": "2023-02-09T17:15:38Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234174018-2234123021"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-312029105-2234174022-2234174018",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.20175,
+    "lat": 36.22974,
+    "label": "Atatürk 46 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T17:14:13Z",
+   "received_at": "2023-02-09T17:14:13Z",
+   "fetched_at": "2023-02-09T17:14:13Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_t_rkiye_flight_1\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-312029105-2234174022-2234174018"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-336633427-2234588927-158756524",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14526,
+    "lat": 36.19513,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:18:31Z",
+   "received_at": "2023-02-09T16:18:31Z",
+   "fetched_at": "2023-02-09T16:18:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-336633427-2234588927-158756524"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366657319-3706466953-3706487290",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14511,
+    "lat": 36.19523,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:18:21Z",
+   "received_at": "2023-02-09T16:18:21Z",
+   "fetched_at": "2023-02-09T16:18:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-366657319-3706466953-3706487290"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366657319-3706487290-9243121967",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14412,
+    "lat": 36.19518,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:18:11Z",
+   "received_at": "2023-02-09T16:18:11Z",
+   "fetched_at": "2023-02-09T16:18:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-366657319-3706487290-9243121967"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659477-2234588902-2234588904",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14401,
+    "lat": 36.19467,
+    "label": "Atatürk 1 Caddesi"
+   },
+   "free_width_m": 2.9,
+   "summary": "Practice: rubble leaves 2.9 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:20:41Z",
+   "received_at": "2023-02-09T16:20:41Z",
+   "fetched_at": "2023-02-09T16:20:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-366659477-2234588902-2234588904"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659477-2234588906-2234588902",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14505,
+    "lat": 36.19466,
+    "label": "Atatürk 1 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:11Z",
+   "received_at": "2023-02-09T16:21:11Z",
+   "fetched_at": "2023-02-09T16:21:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-366659477-2234588906-2234588902"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659477-2234588913-2234588906",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1455,
+    "lat": 36.19469,
+    "label": "Atatürk 1 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:31Z",
+   "received_at": "2023-02-09T16:21:31Z",
+   "fetched_at": "2023-02-09T16:21:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-366659477-2234588913-2234588906"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659477-2234588920-2234588913",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14622,
+    "lat": 36.19475,
+    "label": "Atatürk 1 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:41Z",
+   "received_at": "2023-02-09T16:21:41Z",
+   "fetched_at": "2023-02-09T16:21:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-366659477-2234588920-2234588913"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659478-2234588920-2234588922",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1471,
+    "lat": 36.19493,
+    "label": "Atatürk 1 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:19:11Z",
+   "received_at": "2023-02-09T16:19:11Z",
+   "fetched_at": "2023-02-09T16:19:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-366659478-2234588920-2234588922"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659479-2234588913-2234588915",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14626,
+    "lat": 36.19456,
+    "label": "Uğur Mumcu 5 Caddesi"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:21:51Z",
+   "received_at": "2023-02-09T16:21:51Z",
+   "fetched_at": "2023-02-09T16:21:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-366659479-2234588913-2234588915"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-366659480-2234588915-2234588920",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14635,
+    "lat": 36.19467,
+    "label": "Uğur Mumcu 5 Caddesi"
+   },
+   "free_width_m": 3.3,
+   "summary": "Practice: rubble leaves 3.3 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:22:01Z",
+   "received_at": "2023-02-09T16:22:01Z",
+   "fetched_at": "2023-02-09T16:22:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-366659480-2234588915-2234588920"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477471-10647435144-1179140052",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14715,
+    "lat": 36.19516,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:19:41Z",
+   "received_at": "2023-02-09T16:19:41Z",
+   "fetched_at": "2023-02-09T16:19:41Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-639477471-10647435144-1179140052"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477471-1179140052-1179140240",
+   "drone": "Practice drone",
+   "kind": "road_debris",
+   "place": {
+    "lon": 36.14722,
+    "lat": 36.19506,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": 0.0,
+   "summary": "Practice: rubble across the road, no way through. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:20:01Z",
+   "received_at": "2023-02-09T16:20:01Z",
+   "fetched_at": "2023-02-09T16:20:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "blocked",
+   "checked_by_person": false,
+   "street_id": "osm-639477471-1179140052-1179140240"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477471-1179140240-6025635209",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14757,
+    "lat": 36.19493,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:20:11Z",
+   "received_at": "2023-02-09T16:20:11Z",
+   "fetched_at": "2023-02-09T16:20:11Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-639477471-1179140240-6025635209"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477471-6025635209-7305265102",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14803,
+    "lat": 36.195,
+    "label": "Samandağ Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:20:21Z",
+   "received_at": "2023-02-09T16:20:21Z",
+   "fetched_at": "2023-02-09T16:20:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-639477471-6025635209-7305265102"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477475-1179140616-6025635203",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14825,
+    "lat": 36.1951,
+    "label": "Şükrü Güçlü Bulvarı"
+   },
+   "free_width_m": 3.0,
+   "summary": "Practice: rubble leaves 3.0 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:20:31Z",
+   "received_at": "2023-02-09T16:20:31Z",
+   "fetched_at": "2023-02-09T16:20:31Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-639477475-1179140616-6025635203"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477478-1179140052-2234588922",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14711,
+    "lat": 36.195,
+    "label": "Atatürk 1 Caddesi"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:19:21Z",
+   "received_at": "2023-02-09T16:19:21Z",
+   "fetched_at": "2023-02-09T16:19:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-639477478-1179140052-2234588922"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477479-2234588922-1179140240",
+   "drone": "Practice drone",
+   "kind": "road_narrow",
+   "place": {
+    "lon": 36.14716,
+    "lat": 36.19495,
+    "label": "Şükrü Güçlü Bulvarı"
+   },
+   "free_width_m": 2.3,
+   "summary": "Practice: rubble leaves 2.3 m open. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:19:51Z",
+   "received_at": "2023-02-09T16:19:51Z",
+   "fetched_at": "2023-02-09T16:19:51Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "special_access",
+   "checked_by_person": false,
+   "street_id": "osm-639477479-2234588922-1179140240"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-639477480-6025635209-158756525",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.14815,
+    "lat": 36.19472,
+    "label": "Şükrü Güçlü Bulvarı "
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:22:21Z",
+   "received_at": "2023-02-09T16:22:21Z",
+   "fetched_at": "2023-02-09T16:22:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-639477480-6025635209-158756525"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-782324494-2234462489-2234462497",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1496,
+    "lat": 36.19357,
+    "label": "Şükrü Güçlü Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:27:01Z",
+   "received_at": "2023-02-09T16:27:01Z",
+   "fetched_at": "2023-02-09T16:27:01Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-782324494-2234462489-2234462497"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-hatay-osm-782324494-2234462497-1179140616",
+   "drone": "Practice drone",
+   "kind": "road_clear",
+   "place": {
+    "lon": 36.1492,
+    "lat": 36.19393,
+    "label": "Şükrü Güçlü Bulvarı"
+   },
+   "free_width_m": null,
+   "summary": "Practice: the road is clear. Invented for the practice; not a finding about the real street.",
+   "observed_at": "2023-02-09T16:25:21Z",
+   "received_at": "2023-02-09T16:25:21Z",
+   "fetched_at": "2023-02-09T16:25:21Z",
+   "source": "joint dashboard practice (invented), on the Help.NGO photo map \"hatay_turinclu_akdeniz_mah_armutlu_mah\"",
+   "source_url": "https://openaerialmap.org",
+   "license": "Invented results CC0; photo Help.NGO via OpenAerialMap, CC BY 4.0",
+   "synthetic": true,
+   "road_check_state": "open",
+   "checked_by_person": false,
+   "street_id": "osm-782324494-2234462497-1179140616"
+  }
+ ],
+ "flights": [
+  {
+   "drone": "Practice drone 1",
+   "synthetic": true,
+   "strips": 8,
+   "note": "Practice flight, invented: the photo map is real (Help.NGO, February 2023), but when and how it was flown is not published; strips 50 m apart at 8 m/s are our assumption.",
+   "points": [
+    {
+     "at": "2023-02-09T15:55:00Z",
+     "lon": 36.142957,
+     "lat": 36.192685
+    },
+    {
+     "at": "2023-02-09T15:56:29Z",
+     "lon": 36.15092,
+     "lat": 36.192685
+    },
+    {
+     "at": "2023-02-09T15:56:34Z",
+     "lon": 36.15092,
+     "lat": 36.193077
+    },
+    {
+     "at": "2023-02-09T15:58:04Z",
+     "lon": 36.142957,
+     "lat": 36.193077
+    },
+    {
+     "at": "2023-02-09T15:58:09Z",
+     "lon": 36.142957,
+     "lat": 36.193469
+    },
+    {
+     "at": "2023-02-09T15:59:39Z",
+     "lon": 36.15092,
+     "lat": 36.193469
+    },
+    {
+     "at": "2023-02-09T15:59:44Z",
+     "lon": 36.15092,
+     "lat": 36.193861
+    },
+    {
+     "at": "2023-02-09T16:01:13Z",
+     "lon": 36.142957,
+     "lat": 36.193861
+    },
+    {
+     "at": "2023-02-09T16:01:19Z",
+     "lon": 36.142957,
+     "lat": 36.194254
+    },
+    {
+     "at": "2023-02-09T16:02:48Z",
+     "lon": 36.15092,
+     "lat": 36.194254
+    },
+    {
+     "at": "2023-02-09T16:02:54Z",
+     "lon": 36.15092,
+     "lat": 36.194646
+    },
+    {
+     "at": "2023-02-09T16:04:23Z",
+     "lon": 36.142957,
+     "lat": 36.194646
+    },
+    {
+     "at": "2023-02-09T16:04:29Z",
+     "lon": 36.142957,
+     "lat": 36.195038
+    },
+    {
+     "at": "2023-02-09T16:05:58Z",
+     "lon": 36.15092,
+     "lat": 36.195038
+    },
+    {
+     "at": "2023-02-09T16:06:03Z",
+     "lon": 36.15092,
+     "lat": 36.19543
+    },
+    {
+     "at": "2023-02-09T16:07:33Z",
+     "lon": 36.142957,
+     "lat": 36.19543
+    },
+    {
+     "at": "2023-02-09T16:08:11Z",
+     "lon": 36.142957,
+     "lat": 36.192685
+    }
+   ],
+   "practice": true
+  },
+  {
+   "drone": "Practice drone 2",
+   "synthetic": true,
+   "strips": 23,
+   "note": "Practice flight, invented: the photo map is real (Help.NGO, February 2023), but when and how it was flown is not published; strips 50 m apart at 8 m/s are our assumption.",
+   "points": [
+    {
+     "at": "2023-02-09T16:00:00Z",
+     "lon": 36.192824,
+     "lat": 36.22398
+    },
+    {
+     "at": "2023-02-09T16:02:28Z",
+     "lon": 36.206029,
+     "lat": 36.22398
+    },
+    {
+     "at": "2023-02-09T16:02:34Z",
+     "lon": 36.206029,
+     "lat": 36.224422
+    },
+    {
+     "at": "2023-02-09T16:05:02Z",
+     "lon": 36.192824,
+     "lat": 36.224422
+    },
+    {
+     "at": "2023-02-09T16:05:08Z",
+     "lon": 36.192824,
+     "lat": 36.224865
+    },
+    {
+     "at": "2023-02-09T16:07:36Z",
+     "lon": 36.206029,
+     "lat": 36.224865
+    },
+    {
+     "at": "2023-02-09T16:07:43Z",
+     "lon": 36.206029,
+     "lat": 36.225307
+    },
+    {
+     "at": "2023-02-09T16:10:11Z",
+     "lon": 36.192824,
+     "lat": 36.225307
+    },
+    {
+     "at": "2023-02-09T16:10:17Z",
+     "lon": 36.192824,
+     "lat": 36.225749
+    },
+    {
+     "at": "2023-02-09T16:12:45Z",
+     "lon": 36.206029,
+     "lat": 36.225749
+    },
+    {
+     "at": "2023-02-09T16:12:51Z",
+     "lon": 36.206029,
+     "lat": 36.226192
+    },
+    {
+     "at": "2023-02-09T16:15:19Z",
+     "lon": 36.192824,
+     "lat": 36.226192
+    },
+    {
+     "at": "2023-02-09T16:15:26Z",
+     "lon": 36.192824,
+     "lat": 36.226634
+    },
+    {
+     "at": "2023-02-09T16:17:54Z",
+     "lon": 36.206029,
+     "lat": 36.226634
+    },
+    {
+     "at": "2023-02-09T16:18:00Z",
+     "lon": 36.206029,
+     "lat": 36.227076
+    },
+    {
+     "at": "2023-02-09T16:20:28Z",
+     "lon": 36.192824,
+     "lat": 36.227076
+    },
+    {
+     "at": "2023-02-09T16:20:34Z",
+     "lon": 36.192824,
+     "lat": 36.227519
+    },
+    {
+     "at": "2023-02-09T16:23:02Z",
+     "lon": 36.206029,
+     "lat": 36.227519
+    },
+    {
+     "at": "2023-02-09T16:23:09Z",
+     "lon": 36.206029,
+     "lat": 36.227961
+    },
+    {
+     "at": "2023-02-09T16:25:37Z",
+     "lon": 36.192824,
+     "lat": 36.227961
+    },
+    {
+     "at": "2023-02-09T16:25:43Z",
+     "lon": 36.192824,
+     "lat": 36.228403
+    },
+    {
+     "at": "2023-02-09T16:28:11Z",
+     "lon": 36.206029,
+     "lat": 36.228403
+    },
+    {
+     "at": "2023-02-09T16:28:17Z",
+     "lon": 36.206029,
+     "lat": 36.228845
+    },
+    {
+     "at": "2023-02-09T16:30:45Z",
+     "lon": 36.192824,
+     "lat": 36.228845
+    },
+    {
+     "at": "2023-02-09T16:30:52Z",
+     "lon": 36.192824,
+     "lat": 36.229288
+    },
+    {
+     "at": "2023-02-09T16:33:20Z",
+     "lon": 36.206029,
+     "lat": 36.229288
+    },
+    {
+     "at": "2023-02-09T16:33:26Z",
+     "lon": 36.206029,
+     "lat": 36.22973
+    },
+    {
+     "at": "2023-02-09T16:35:54Z",
+     "lon": 36.192824,
+     "lat": 36.22973
+    },
+    {
+     "at": "2023-02-09T16:36:00Z",
+     "lon": 36.192824,
+     "lat": 36.230172
+    },
+    {
+     "at": "2023-02-09T16:38:28Z",
+     "lon": 36.206029,
+     "lat": 36.230172
+    },
+    {
+     "at": "2023-02-09T16:38:35Z",
+     "lon": 36.206029,
+     "lat": 36.230615
+    },
+    {
+     "at": "2023-02-09T16:41:03Z",
+     "lon": 36.192824,
+     "lat": 36.230615
+    },
+    {
+     "at": "2023-02-09T16:41:09Z",
+     "lon": 36.192824,
+     "lat": 36.231057
+    },
+    {
+     "at": "2023-02-09T16:43:37Z",
+     "lon": 36.206029,
+     "lat": 36.231057
+    },
+    {
+     "at": "2023-02-09T16:43:43Z",
+     "lon": 36.206029,
+     "lat": 36.231499
+    },
+    {
+     "at": "2023-02-09T16:46:11Z",
+     "lon": 36.192824,
+     "lat": 36.231499
+    },
+    {
+     "at": "2023-02-09T16:46:18Z",
+     "lon": 36.192824,
+     "lat": 36.231942
+    },
+    {
+     "at": "2023-02-09T16:48:46Z",
+     "lon": 36.206029,
+     "lat": 36.231942
+    },
+    {
+     "at": "2023-02-09T16:48:52Z",
+     "lon": 36.206029,
+     "lat": 36.232384
+    },
+    {
+     "at": "2023-02-09T16:51:20Z",
+     "lon": 36.192824,
+     "lat": 36.232384
+    },
+    {
+     "at": "2023-02-09T16:51:26Z",
+     "lon": 36.192824,
+     "lat": 36.232826
+    },
+    {
+     "at": "2023-02-09T16:53:54Z",
+     "lon": 36.206029,
+     "lat": 36.232826
+    },
+    {
+     "at": "2023-02-09T16:54:01Z",
+     "lon": 36.206029,
+     "lat": 36.233269
+    },
+    {
+     "at": "2023-02-09T16:56:29Z",
+     "lon": 36.192824,
+     "lat": 36.233269
+    },
+    {
+     "at": "2023-02-09T16:56:35Z",
+     "lon": 36.192824,
+     "lat": 36.233711
+    },
+    {
+     "at": "2023-02-09T16:59:03Z",
+     "lon": 36.206029,
+     "lat": 36.233711
+    },
+    {
+     "at": "2023-02-09T17:02:23Z",
+     "lon": 36.192824,
+     "lat": 36.22398
+    }
+   ],
+   "practice": true
+  },
+  {
+   "drone": "Practice drone 3",
+   "synthetic": true,
+   "strips": 9,
+   "note": "Practice flight, invented: the photo map is real (Help.NGO, February 2023), but when and how it was flown is not published; strips 50 m apart at 8 m/s are our assumption.",
+   "points": [
+    {
+     "at": "2023-02-09T16:05:00Z",
+     "lon": 36.208208,
+     "lat": 36.225072
+    },
+    {
+     "at": "2023-02-09T16:05:30Z",
+     "lon": 36.210918,
+     "lat": 36.225072
+    },
+    {
+     "at": "2023-02-09T16:05:36Z",
+     "lon": 36.210918,
+     "lat": 36.225505
+    },
+    {
+     "at": "2023-02-09T16:06:06Z",
+     "lon": 36.208208,
+     "lat": 36.225505
+    },
+    {
+     "at": "2023-02-09T16:06:12Z",
+     "lon": 36.208208,
+     "lat": 36.225937
+    },
+    {
+     "at": "2023-02-09T16:06:43Z",
+     "lon": 36.210918,
+     "lat": 36.225937
+    },
+    {
+     "at": "2023-02-09T16:06:49Z",
+     "lon": 36.210918,
+     "lat": 36.22637
+    },
+    {
+     "at": "2023-02-09T16:07:19Z",
+     "lon": 36.208208,
+     "lat": 36.22637
+    },
+    {
+     "at": "2023-02-09T16:07:25Z",
+     "lon": 36.208208,
+     "lat": 36.226802
+    },
+    {
+     "at": "2023-02-09T16:07:56Z",
+     "lon": 36.210918,
+     "lat": 36.226802
+    },
+    {
+     "at": "2023-02-09T16:08:01Z",
+     "lon": 36.210918,
+     "lat": 36.227235
+    },
+    {
+     "at": "2023-02-09T16:08:32Z",
+     "lon": 36.208208,
+     "lat": 36.227235
+    },
+    {
+     "at": "2023-02-09T16:08:38Z",
+     "lon": 36.208208,
+     "lat": 36.227668
+    },
+    {
+     "at": "2023-02-09T16:09:08Z",
+     "lon": 36.210918,
+     "lat": 36.227668
+    },
+    {
+     "at": "2023-02-09T16:09:14Z",
+     "lon": 36.210918,
+     "lat": 36.2281
+    },
+    {
+     "at": "2023-02-09T16:09:45Z",
+     "lon": 36.208208,
+     "lat": 36.2281
+    },
+    {
+     "at": "2023-02-09T16:09:51Z",
+     "lon": 36.208208,
+     "lat": 36.228533
+    },
+    {
+     "at": "2023-02-09T16:10:21Z",
+     "lon": 36.210918,
+     "lat": 36.228533
+    },
+    {
+     "at": "2023-02-09T16:11:18Z",
+     "lon": 36.208208,
+     "lat": 36.225072
+    }
+   ],
+   "practice": true
+  },
+  {
+   "drone": "Practice drone 4",
+   "synthetic": true,
+   "strips": 12,
+   "note": "Practice flight, invented: the photo map is real (Help.NGO, February 2023), but when and how it was flown is not published; strips 50 m apart at 8 m/s are our assumption.",
+   "points": [
+    {
+     "at": "2023-02-09T16:10:00Z",
+     "lon": 36.207601,
+     "lat": 36.221968
+    },
+    {
+     "at": "2023-02-09T16:10:42Z",
+     "lon": 36.211371,
+     "lat": 36.221968
+    },
+    {
+     "at": "2023-02-09T16:10:48Z",
+     "lon": 36.211371,
+     "lat": 36.222397
+    },
+    {
+     "at": "2023-02-09T16:11:30Z",
+     "lon": 36.207601,
+     "lat": 36.222397
+    },
+    {
+     "at": "2023-02-09T16:11:36Z",
+     "lon": 36.207601,
+     "lat": 36.222826
+    },
+    {
+     "at": "2023-02-09T16:12:18Z",
+     "lon": 36.211371,
+     "lat": 36.222826
+    },
+    {
+     "at": "2023-02-09T16:12:24Z",
+     "lon": 36.211371,
+     "lat": 36.223254
+    },
+    {
+     "at": "2023-02-09T16:13:07Z",
+     "lon": 36.207601,
+     "lat": 36.223254
+    },
+    {
+     "at": "2023-02-09T16:13:12Z",
+     "lon": 36.207601,
+     "lat": 36.223683
+    },
+    {
+     "at": "2023-02-09T16:13:55Z",
+     "lon": 36.211371,
+     "lat": 36.223683
+    },
+    {
+     "at": "2023-02-09T16:14:01Z",
+     "lon": 36.211371,
+     "lat": 36.224112
+    },
+    {
+     "at": "2023-02-09T16:14:43Z",
+     "lon": 36.207601,
+     "lat": 36.224112
+    },
+    {
+     "at": "2023-02-09T16:14:49Z",
+     "lon": 36.207601,
+     "lat": 36.224541
+    },
+    {
+     "at": "2023-02-09T16:15:31Z",
+     "lon": 36.211371,
+     "lat": 36.224541
+    },
+    {
+     "at": "2023-02-09T16:15:37Z",
+     "lon": 36.211371,
+     "lat": 36.22497
+    },
+    {
+     "at": "2023-02-09T16:16:20Z",
+     "lon": 36.207601,
+     "lat": 36.22497
+    },
+    {
+     "at": "2023-02-09T16:16:25Z",
+     "lon": 36.207601,
+     "lat": 36.225399
+    },
+    {
+     "at": "2023-02-09T16:17:08Z",
+     "lon": 36.211371,
+     "lat": 36.225399
+    },
+    {
+     "at": "2023-02-09T16:17:14Z",
+     "lon": 36.211371,
+     "lat": 36.225827
+    },
+    {
+     "at": "2023-02-09T16:17:56Z",
+     "lon": 36.207601,
+     "lat": 36.225827
+    },
+    {
+     "at": "2023-02-09T16:18:02Z",
+     "lon": 36.207601,
+     "lat": 36.226256
+    },
+    {
+     "at": "2023-02-09T16:18:44Z",
+     "lon": 36.211371,
+     "lat": 36.226256
+    },
+    {
+     "at": "2023-02-09T16:18:50Z",
+     "lon": 36.211371,
+     "lat": 36.226685
+    },
+    {
+     "at": "2023-02-09T16:19:33Z",
+     "lon": 36.207601,
+     "lat": 36.226685
+    },
+    {
+     "at": "2023-02-09T16:20:38Z",
+     "lon": 36.207601,
+     "lat": 36.221968
+    }
+   ],
+   "practice": true
+  },
+  {
+   "drone": "Practice drone 5",
+   "synthetic": true,
+   "strips": 12,
+   "note": "Practice flight, invented: the photo map is real (Help.NGO, February 2023), but when and how it was flown is not published; strips 50 m apart at 8 m/s are our assumption.",
+   "points": [
+    {
+     "at": "2023-02-09T16:15:00Z",
+     "lon": 36.229427,
+     "lat": 36.218689
+    },
+    {
+     "at": "2023-02-09T16:15:59Z",
+     "lon": 36.234767,
+     "lat": 36.218689
+    },
+    {
+     "at": "2023-02-09T16:16:06Z",
+     "lon": 36.234767,
+     "lat": 36.219134
+    },
+    {
+     "at": "2023-02-09T16:17:06Z",
+     "lon": 36.229427,
+     "lat": 36.219134
+    },
+    {
+     "at": "2023-02-09T16:17:12Z",
+     "lon": 36.229427,
+     "lat": 36.21958
+    },
+    {
+     "at": "2023-02-09T16:18:12Z",
+     "lon": 36.234767,
+     "lat": 36.21958
+    },
+    {
+     "at": "2023-02-09T16:18:18Z",
+     "lon": 36.234767,
+     "lat": 36.220025
+    },
+    {
+     "at": "2023-02-09T16:19:18Z",
+     "lon": 36.229427,
+     "lat": 36.220025
+    },
+    {
+     "at": "2023-02-09T16:19:24Z",
+     "lon": 36.229427,
+     "lat": 36.22047
+    },
+    {
+     "at": "2023-02-09T16:20:24Z",
+     "lon": 36.234767,
+     "lat": 36.22047
+    },
+    {
+     "at": "2023-02-09T16:20:30Z",
+     "lon": 36.234767,
+     "lat": 36.220915
+    },
+    {
+     "at": "2023-02-09T16:21:30Z",
+     "lon": 36.229427,
+     "lat": 36.220915
+    },
+    {
+     "at": "2023-02-09T16:21:36Z",
+     "lon": 36.229427,
+     "lat": 36.221361
+    },
+    {
+     "at": "2023-02-09T16:22:36Z",
+     "lon": 36.234767,
+     "lat": 36.221361
+    },
+    {
+     "at": "2023-02-09T16:22:42Z",
+     "lon": 36.234767,
+     "lat": 36.221806
+    },
+    {
+     "at": "2023-02-09T16:23:42Z",
+     "lon": 36.229427,
+     "lat": 36.221806
+    },
+    {
+     "at": "2023-02-09T16:23:48Z",
+     "lon": 36.229427,
+     "lat": 36.222251
+    },
+    {
+     "at": "2023-02-09T16:24:48Z",
+     "lon": 36.234767,
+     "lat": 36.222251
+    },
+    {
+     "at": "2023-02-09T16:24:54Z",
+     "lon": 36.234767,
+     "lat": 36.222696
+    },
+    {
+     "at": "2023-02-09T16:25:54Z",
+     "lon": 36.229427,
+     "lat": 36.222696
+    },
+    {
+     "at": "2023-02-09T16:26:00Z",
+     "lon": 36.229427,
+     "lat": 36.223142
+    },
+    {
+     "at": "2023-02-09T16:27:00Z",
+     "lon": 36.234767,
+     "lat": 36.223142
+    },
+    {
+     "at": "2023-02-09T16:27:07Z",
+     "lon": 36.234767,
+     "lat": 36.223587
+    },
+    {
+     "at": "2023-02-09T16:28:07Z",
+     "lon": 36.229427,
+     "lat": 36.223587
+    },
+    {
+     "at": "2023-02-09T16:29:14Z",
+     "lon": 36.229427,
+     "lat": 36.218689
+    }
+   ],
+   "practice": true
+  }
+ ]
+}

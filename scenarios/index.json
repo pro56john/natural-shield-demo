@@ -1,0 +1,82 @@
+{
+  "scenarios": [
+    {
+      "id": "marmaris_2022",
+      "title": "Marmaris 2022 wildfire (21–24 June)",
+      "center": [
+        28.15,
+        36.85
+      ],
+      "zoom": 11.2,
+      "start": "2022-06-21T17:00:00Z",
+      "end": "2022-06-24T01:00:00Z",
+      "initial": "2022-06-22T01:02:00Z",
+      "timezone": "Europe/Istanbul",
+      "files": {
+        "fire_front": "marmaris_2022/firefront.geojson",
+        "caller_reports": "marmaris_2022/caller_reports.json",
+        "street_access": "marmaris_2022/street_access.geojson",
+        "responders": "marmaris_2022/responders.json",
+        "drone_findings": "marmaris_2022/drone_findings.json",
+        "weather": "marmaris_2022/weather.json"
+      },
+      "mode": "wildfire",
+      "label": "Wildfire Marmaris"
+    },
+    {
+      "id": "hatay_quake",
+      "mode": "city",
+      "label": "Earthquake Hatay",
+      "title": "Hatay earthquake practice (Defne, 9 February 2023)",
+      "status_line": "Road results are the drone team's own. Practice: the calls are invented",
+      "center": [
+        36.1493,
+        36.1977
+      ],
+      "zoom": 15.2,
+      "start": "2023-02-09T15:30:00Z",
+      "end": "2023-02-09T18:00:00Z",
+      "initial": "2023-02-09T15:50:00Z",
+      "timezone": "Europe/Istanbul",
+      "files": {
+        "caller_reports": "hatay_quake/caller_reports.json",
+        "street_access": "hatay_quake/street_access.geojson",
+        "responders": "hatay_quake/responders.json",
+        "drone_findings": "hatay_quake/drone_findings.json",
+        "street_photos": "hatay_quake/photos/index.json",
+        "practice_roads": "hatay_quake/practice/roads.json",
+        "practice_photos": "hatay_quake/practice/photos/index.json",
+        "buildings": "hatay_quake/buildings.geojson"
+      },
+      "onset": {
+        "at": "2023-02-06T01:17:00Z",
+        "what": "the earthquake",
+        "note": "The main shock: Kahramanmaraş (Pazarcık) M7.8, 6 Feb 2023, 04:17 Türkiye time. The practice is set days after it."
+      },
+      "drone_hub": {
+        "lon": 36.15739,
+        "lat": 36.20246,
+        "name": "Hatay Büyükşehir İtfaiye Daire Başkanlığı",
+        "note": "Fire brigade headquarters, placed from its published address, not surveyed (hub/stations/hatay_fire_addresses.csv)."
+      },
+      "struck_at": "2023-02-06T01:17:00Z"
+    },
+    {
+      "id": "city_live",
+      "mode": "city",
+      "live": true,
+      "title": "City: calls and texts arriving now",
+      "center": [
+        23.73,
+        37.975
+      ],
+      "zoom": 12.6,
+      "timezone": "Europe/Athens",
+      "files": {
+        "caller_reports": "/api/live/caller_reports",
+        "street_area": "/api/streets/area"
+      },
+      "label": "Live calls"
+    }
+  ]
+}

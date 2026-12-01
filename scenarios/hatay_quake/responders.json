@@ -1,0 +1,60 @@
+{
+ "metadata": {
+  "record": "Responder",
+  "schema_version": "0.2.0",
+  "synthetic": false,
+  "note": "Places crews leave from. Whether a crew is free there is assumed. The fire station is the nearest one in OpenStreetMap, at Hatay Airport; the city's own fire brigade is not in the map data.",
+  "left_out": [
+   {
+    "id": "osm-way-1276304314",
+    "reason": "Defne Devlet Hastanesi opened on 21-22 May 2023, after the earthquake (Ministry of Health)."
+   },
+   {
+    "id": "osm-way-1226131924",
+    "reason": "Kocaeli Büyükşehir Belediyesi Hastanesi: a hospital set up in Defne after the earthquake with Kocaeli's help."
+   },
+   {
+    "id": "osm-way-1141900788",
+    "reason": "Özel Antakya Göz Hastanesi: an eye hospital, not an emergency hospital."
+   },
+   {
+    "id": "osm-way-1139297314",
+    "reason": "Özel Mozaik: a women's health and birth centre, not an emergency hospital."
+   }
+  ]
+ },
+ "records": [
+  {
+   "schema_version": "0.2.0",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:30:00Z",
+   "received_at": "2023-02-09T15:30:00Z",
+   "source": "OpenStreetMap",
+   "id": "osm-way-392046187",
+   "name": "Antakya Devlet Hastanesi",
+   "kind": "hospital",
+   "place": {
+    "lon": 36.136632,
+    "lat": 36.214281883333335
+   },
+   "source_url": "https://www.openstreetmap.org/way/392046187"
+  },
+  {
+   "schema_version": "0.2.0",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:30:00Z",
+   "received_at": "2023-02-09T15:30:00Z",
+   "source": "OpenStreetMap",
+   "id": "osm-way-810271132",
+   "name": "Hatay Airport ARFF",
+   "kind": "fire_station",
+   "place": {
+    "lon": 36.28354114,
+    "lat": 36.36444128
+   },
+   "source_url": "https://www.openstreetmap.org/way/810271132"
+  }
+ ]
+}

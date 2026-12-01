@@ -1,0 +1,1203 @@
+{
+ "metadata": {
+  "record": "DroneFinding",
+  "schema_version": "0.3.0",
+  "synthetic": true,
+  "note": "Practice data: invented road findings and flight paths, no drone flew. The drones look at roads only, not for people. Each finding gives the opening left for a vehicle."
+ },
+ "records": [
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-002",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630658-1343534376-1343534421",
+   "place": {
+    "lon": 28.13104,
+    "lat": 36.81221,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:05:01.337Z",
+   "received_at": "2022-06-22T01:06:01.337Z",
+   "fetched_at": "2026-11-13T03:11:22.333Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-003",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-769435455-270974348-1343534421",
+   "place": {
+    "lon": 28.13104,
+    "lat": 36.81221,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8.9,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:05:22.422Z",
+   "received_at": "2022-06-22T01:06:22.422Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-004",
+   "confidence": 0.8,
+   "kind": "road_narrow",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-32457786-270974348-8154688376",
+   "place": {
+    "lon": 28.13613,
+    "lat": 36.81677,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 3.1,
+   "summary": "Fallen branches along one side. Opening 3.1 m: an ambulance passes, a fire engine does not.",
+   "observed_at": "2022-06-22T01:06:50.057Z",
+   "received_at": "2022-06-22T01:07:50.057Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-005",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-32457786-5557933107-8154688376",
+   "place": {
+    "lon": 28.13779,
+    "lat": 36.82304,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 9,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:07:43.440Z",
+   "received_at": "2022-06-22T01:08:43.440Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-006",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-32457785-270974209-12228476682",
+   "place": {
+    "lon": 28.15312,
+    "lat": 36.83347,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.4,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:11:09.051Z",
+   "received_at": "2022-06-22T01:12:09.051Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-007",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-32457785-519066454-12228476682",
+   "place": {
+    "lon": 28.15312,
+    "lat": 36.83347,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:11:25.302Z",
+   "received_at": "2022-06-22T01:12:25.302Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-008",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-32457785-519066454-12228478309",
+   "place": {
+    "lon": 28.15665,
+    "lat": 36.83302,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:11:41.862Z",
+   "received_at": "2022-06-22T01:12:41.862Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-009",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-32457785-270974178-4332015925",
+   "place": {
+    "lon": 28.16438,
+    "lat": 36.83168,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:12:59.417Z",
+   "received_at": "2022-06-22T01:13:59.417Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-010",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630637-270974936-1343534421",
+   "place": {
+    "lon": 28.13104,
+    "lat": 36.81221,
+    "label": "Unnamed road 1.8 km from Hisarönü (36.8120° N, 28.1311° E)"
+   },
+   "free_width_m": 7.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:21:01.302Z",
+   "received_at": "2022-06-22T01:22:01.302Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-011",
+   "confidence": 0.8,
+   "kind": "road_narrow",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630686-270974936-7182244641",
+   "place": {
+    "lon": 28.1314,
+    "lat": 36.81077,
+    "label": "Unnamed road 1.8 km from Hisarönü (36.8113° N, 28.1313° E)"
+   },
+   "free_width_m": 2.8,
+   "summary": "A burnt-out car at the roadside. Opening 2.8 m: an ambulance passes, a fire engine does not.",
+   "observed_at": "2022-06-22T01:21:14.262Z",
+   "received_at": "2022-06-22T01:22:14.262Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-012",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630686-270974939-7182244641",
+   "place": {
+    "lon": 28.1314,
+    "lat": 36.81077,
+    "label": "Unnamed road 1.7 km from Hisarönü (36.8105° N, 28.1315° E)"
+   },
+   "free_width_m": 7.1,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:21:20.022Z",
+   "received_at": "2022-06-22T01:22:20.022Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-013",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630626-270974939-270974940",
+   "place": {
+    "lon": 28.13167,
+    "lat": 36.80979,
+    "label": "Unnamed road 1.6 km from Hisarönü (36.8100° N, 28.1316° E)"
+   },
+   "free_width_m": 7.2,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:21:25.680Z",
+   "received_at": "2022-06-22T01:22:25.680Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-014",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630680-270974940-270974941",
+   "place": {
+    "lon": 28.13182,
+    "lat": 36.80921,
+    "label": "Marmaris Bozburun Yolu"
+   },
+   "free_width_m": 8.3,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:21:32.468Z",
+   "received_at": "2022-06-22T01:22:32.468Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-015",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-24936068-270974936-1343534376",
+   "place": {
+    "lon": 28.13094,
+    "lat": 36.81212,
+    "label": "Unnamed road 1.8 km from Hisarönü (36.8120° N, 28.1310° E)"
+   },
+   "free_width_m": 8.8,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:22:06.720Z",
+   "received_at": "2022-06-22T01:23:06.720Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-016",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-24936068-270974935-1343534376",
+   "place": {
+    "lon": 28.13094,
+    "lat": 36.81212,
+    "label": "Unnamed road 1.9 km from Hisarönü (36.8122° N, 28.1309° E)"
+   },
+   "free_width_m": 8.7,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:22:07.645Z",
+   "received_at": "2022-06-22T01:23:07.645Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-017",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630658-1343534364-1343534376",
+   "place": {
+    "lon": 28.13094,
+    "lat": 36.81212,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:28:36.240Z",
+   "received_at": "2022-06-22T01:29:36.240Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-018",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 1",
+   "street_id": "marmaris_2022-street-119630675-270974351-1343534364",
+   "place": {
+    "lon": 28.12951,
+    "lat": 36.81107,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T01:28:57.737Z",
+   "received_at": "2022-06-22T01:29:57.737Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-001",
+   "confidence": 0.8,
+   "kind": "road_debris",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-5557933042-5557933059",
+   "free_width_m": 0.8,
+   "place": {
+    "lon": 28.09151,
+    "lat": 36.79823,
+    "label": "Marmaris Datça Yolu"
+   },
+   "summary": "Fallen trees across the road. Opening 0.8 m: no vehicle can pass.",
+   "observed_at": "2022-06-22T02:10:00Z",
+   "received_at": "2022-06-22T02:11:00Z",
+   "fetched_at": "2026-11-13T03:11:22.330Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-019",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-5557933042-13972435452",
+   "place": {
+    "lon": 28.09076,
+    "lat": 36.80323,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:12:43.748Z",
+   "received_at": "2022-06-22T02:13:43.748Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-020",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-9689969221-13972435452",
+   "place": {
+    "lon": 28.09868,
+    "lat": 36.8032,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.3,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:12:47.451Z",
+   "received_at": "2022-06-22T02:13:47.451Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-021",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-9689969221-9689969228",
+   "place": {
+    "lon": 28.10315,
+    "lat": 36.80354,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8.8,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:13:24.891Z",
+   "received_at": "2022-06-22T02:14:24.891Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-022",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-270974375-9689969228",
+   "place": {
+    "lon": 28.10315,
+    "lat": 36.80354,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.9,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:13:27.462Z",
+   "received_at": "2022-06-22T02:14:27.462Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-023",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-270974375-1250473546",
+   "place": {
+    "lon": 28.11157,
+    "lat": 36.80438,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8.2,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:15:16.697Z",
+   "received_at": "2022-06-22T02:16:16.697Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-024",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-32457787-270974358-1250473546",
+   "place": {
+    "lon": 28.11635,
+    "lat": 36.8054,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 8,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:16:06.274Z",
+   "received_at": "2022-06-22T02:17:06.274Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-025",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-119630675-270974356-270974358",
+   "place": {
+    "lon": 28.12105,
+    "lat": 36.80522,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.2,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:16:21.702Z",
+   "received_at": "2022-06-22T02:17:21.702Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-026",
+   "confidence": 0.8,
+   "kind": "road_narrow",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-119630675-270974351-270974356",
+   "place": {
+    "lon": 28.12478,
+    "lat": 36.80723,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 3.4,
+   "summary": "Rockfall on one lane. Opening 3.4 m: an ambulance passes, a fire engine does not.",
+   "observed_at": "2022-06-22T02:17:36.685Z",
+   "received_at": "2022-06-22T02:18:36.685Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  },
+  {
+   "schema_version": "0.3.0",
+   "id": "practice-drone-027",
+   "confidence": 0.8,
+   "kind": "road_clear",
+   "drone": "Drone 2",
+   "street_id": "marmaris_2022-street-119630678-270974348-1343533394",
+   "place": {
+    "lon": 28.13219,
+    "lat": 36.81326,
+    "label": "Marmaris Datça Yolu"
+   },
+   "free_width_m": 7.6,
+   "summary": "Road clear.",
+   "observed_at": "2022-06-22T02:35:27.942Z",
+   "received_at": "2022-06-22T02:36:27.942Z",
+   "fetched_at": "2026-11-13T03:11:22.334Z",
+   "synthetic": true,
+   "source": "joint dashboard practice data (no drone flew)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)"
+  }
+ ],
+ "flights": [
+  {
+   "drone": "Drone 1",
+   "synthetic": true,
+   "points": [
+    {
+     "at": "2022-06-22T00:59:00Z",
+     "lon": 28.24505,
+     "lat": 36.86159
+    },
+    {
+     "at": "2022-06-22T01:05:00Z",
+     "lon": 28.13094,
+     "lat": 36.81212
+    },
+    {
+     "at": "2022-06-22T01:05:01.337Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T01:05:22.422Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T01:06:50.057Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T01:07:43.440Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T01:08:55.748Z",
+     "lon": 28.14083,
+     "lat": 36.83049
+    },
+    {
+     "at": "2022-06-22T01:09:24.857Z",
+     "lon": 28.14238,
+     "lat": 36.83271
+    },
+    {
+     "at": "2022-06-22T01:10:15.977Z",
+     "lon": 28.14746,
+     "lat": 36.83442
+    },
+    {
+     "at": "2022-06-22T01:10:26.365Z",
+     "lon": 28.14856,
+     "lat": 36.83419
+    },
+    {
+     "at": "2022-06-22T01:10:49.200Z",
+     "lon": 28.15098,
+     "lat": 36.83374
+    },
+    {
+     "at": "2022-06-22T01:11:03.085Z",
+     "lon": 28.15247,
+     "lat": 36.83355
+    },
+    {
+     "at": "2022-06-22T01:11:09.051Z",
+     "lon": 28.15312,
+     "lat": 36.83347
+    },
+    {
+     "at": "2022-06-22T01:11:25.302Z",
+     "lon": 28.15487,
+     "lat": 36.83325
+    },
+    {
+     "at": "2022-06-22T01:11:41.862Z",
+     "lon": 28.15665,
+     "lat": 36.83302
+    },
+    {
+     "at": "2022-06-22T01:12:10.971Z",
+     "lon": 28.15978,
+     "lat": 36.83258
+    },
+    {
+     "at": "2022-06-22T01:12:48.822Z",
+     "lon": 28.16383,
+     "lat": 36.83199
+    },
+    {
+     "at": "2022-06-22T01:12:59.417Z",
+     "lon": 28.16465,
+     "lat": 36.83136
+    },
+    {
+     "at": "2022-06-22T01:13:10.011Z",
+     "lon": 28.16383,
+     "lat": 36.83199
+    },
+    {
+     "at": "2022-06-22T01:13:47.862Z",
+     "lon": 28.15978,
+     "lat": 36.83258
+    },
+    {
+     "at": "2022-06-22T01:14:16.971Z",
+     "lon": 28.15665,
+     "lat": 36.83302
+    },
+    {
+     "at": "2022-06-22T01:14:33.531Z",
+     "lon": 28.15487,
+     "lat": 36.83325
+    },
+    {
+     "at": "2022-06-22T01:14:49.782Z",
+     "lon": 28.15312,
+     "lat": 36.83347
+    },
+    {
+     "at": "2022-06-22T01:14:55.748Z",
+     "lon": 28.15247,
+     "lat": 36.83355
+    },
+    {
+     "at": "2022-06-22T01:15:09.634Z",
+     "lon": 28.15098,
+     "lat": 36.83374
+    },
+    {
+     "at": "2022-06-22T01:15:32.468Z",
+     "lon": 28.14856,
+     "lat": 36.83419
+    },
+    {
+     "at": "2022-06-22T01:15:42.857Z",
+     "lon": 28.14746,
+     "lat": 36.83442
+    },
+    {
+     "at": "2022-06-22T01:16:33.977Z",
+     "lon": 28.14238,
+     "lat": 36.83271
+    },
+    {
+     "at": "2022-06-22T01:17:03.085Z",
+     "lon": 28.14083,
+     "lat": 36.83049
+    },
+    {
+     "at": "2022-06-22T01:18:15.394Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T01:19:08.777Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T01:20:36.411Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T01:20:57.497Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T01:21:01.302Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T01:21:14.262Z",
+     "lon": 28.1314,
+     "lat": 36.81077
+    },
+    {
+     "at": "2022-06-22T01:21:20.022Z",
+     "lon": 28.13153,
+     "lat": 36.81027
+    },
+    {
+     "at": "2022-06-22T01:21:25.680Z",
+     "lon": 28.13167,
+     "lat": 36.80979
+    },
+    {
+     "at": "2022-06-22T01:21:32.468Z",
+     "lon": 28.13182,
+     "lat": 36.80921
+    },
+    {
+     "at": "2022-06-22T01:21:39.257Z",
+     "lon": 28.13167,
+     "lat": 36.80979
+    },
+    {
+     "at": "2022-06-22T01:21:44.914Z",
+     "lon": 28.13153,
+     "lat": 36.81027
+    },
+    {
+     "at": "2022-06-22T01:21:50.674Z",
+     "lon": 28.1314,
+     "lat": 36.81077
+    },
+    {
+     "at": "2022-06-22T01:22:03.634Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T01:22:06.720Z",
+     "lon": 28.13094,
+     "lat": 36.81212
+    },
+    {
+     "at": "2022-06-22T01:22:07.645Z",
+     "lon": 28.13089,
+     "lat": 36.81219
+    },
+    {
+     "at": "2022-06-22T01:22:08.571Z",
+     "lon": 28.13094,
+     "lat": 36.81212
+    },
+    {
+     "at": "2022-06-22T01:22:11.657Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T01:22:24.617Z",
+     "lon": 28.1314,
+     "lat": 36.81077
+    },
+    {
+     "at": "2022-06-22T01:22:30.377Z",
+     "lon": 28.13153,
+     "lat": 36.81027
+    },
+    {
+     "at": "2022-06-22T01:22:36.137Z",
+     "lon": 28.1314,
+     "lat": 36.81077
+    },
+    {
+     "at": "2022-06-22T01:22:49.097Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T01:22:52.902Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T01:23:13.988Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T01:24:41.622Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T01:25:35.005Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T01:26:28.388Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T01:27:56.022Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T01:28:17.108Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T01:28:18.445Z",
+     "lon": 28.13094,
+     "lat": 36.81212
+    },
+    {
+     "at": "2022-06-22T01:28:36.240Z",
+     "lon": 28.12951,
+     "lat": 36.81107
+    },
+    {
+     "at": "2022-06-22T01:28:57.737Z",
+     "lon": 28.12786,
+     "lat": 36.80973
+    },
+    {
+     "at": "2022-06-22T01:29:19.234Z",
+     "lon": 28.12951,
+     "lat": 36.81107
+    },
+    {
+     "at": "2022-06-22T01:29:37.028Z",
+     "lon": 28.13094,
+     "lat": 36.81212
+    },
+    {
+     "at": "2022-06-22T01:29:38.365Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T01:29:59.451Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T01:31:27.085Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T01:32:20.468Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T01:33:32.777Z",
+     "lon": 28.14083,
+     "lat": 36.83049
+    },
+    {
+     "at": "2022-06-22T01:34:01.885Z",
+     "lon": 28.14238,
+     "lat": 36.83271
+    },
+    {
+     "at": "2022-06-22T01:34:53.005Z",
+     "lon": 28.14746,
+     "lat": 36.83442
+    },
+    {
+     "at": "2022-06-22T01:35:03.394Z",
+     "lon": 28.14856,
+     "lat": 36.83419
+    },
+    {
+     "at": "2022-06-22T01:35:26.228Z",
+     "lon": 28.15098,
+     "lat": 36.83374
+    },
+    {
+     "at": "2022-06-22T01:35:40.114Z",
+     "lon": 28.15247,
+     "lat": 36.83355
+    },
+    {
+     "at": "2022-06-22T01:35:46.080Z",
+     "lon": 28.15312,
+     "lat": 36.83347
+    },
+    {
+     "at": "2022-06-22T01:36:02.331Z",
+     "lon": 28.15487,
+     "lat": 36.83325
+    },
+    {
+     "at": "2022-06-22T01:42:02.331Z",
+     "lon": 28.24505,
+     "lat": 36.86159
+    }
+   ]
+  },
+  {
+   "drone": "Drone 2",
+   "synthetic": true,
+   "points": [
+    {
+     "at": "2022-06-22T02:04:00Z",
+     "lon": 28.24505,
+     "lat": 36.86159
+    },
+    {
+     "at": "2022-06-22T02:10:00Z",
+     "lon": 28.08993,
+     "lat": 36.79948
+    },
+    {
+     "at": "2022-06-22T02:10:44.434Z",
+     "lon": 28.09202,
+     "lat": 36.80008
+    },
+    {
+     "at": "2022-06-22T02:12:43.748Z",
+     "lon": 28.09868,
+     "lat": 36.8032
+    },
+    {
+     "at": "2022-06-22T02:12:47.451Z",
+     "lon": 28.09909,
+     "lat": 36.80323
+    },
+    {
+     "at": "2022-06-22T02:13:24.891Z",
+     "lon": 28.10315,
+     "lat": 36.80354
+    },
+    {
+     "at": "2022-06-22T02:13:27.462Z",
+     "lon": 28.10343,
+     "lat": 36.80356
+    },
+    {
+     "at": "2022-06-22T02:15:16.697Z",
+     "lon": 28.11487,
+     "lat": 36.80513
+    },
+    {
+     "at": "2022-06-22T02:16:06.274Z",
+     "lon": 28.12022,
+     "lat": 36.80523
+    },
+    {
+     "at": "2022-06-22T02:16:21.702Z",
+     "lon": 28.1219,
+     "lat": 36.80528
+    },
+    {
+     "at": "2022-06-22T02:17:36.685Z",
+     "lon": 28.12786,
+     "lat": 36.80973
+    },
+    {
+     "at": "2022-06-22T02:17:58.182Z",
+     "lon": 28.12951,
+     "lat": 36.81107
+    },
+    {
+     "at": "2022-06-22T02:18:15.977Z",
+     "lon": 28.13094,
+     "lat": 36.81212
+    },
+    {
+     "at": "2022-06-22T02:18:19.062Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T02:18:22.868Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T02:18:43.954Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T02:20:11.588Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T02:21:04.971Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T02:21:58.354Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T02:23:25.988Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T02:23:47.074Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T02:23:50.880Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T02:23:54.685Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T02:24:15.771Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T02:25:43.405Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T02:26:36.788Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T02:27:30.171Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T02:28:57.805Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T02:29:18.891Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T02:29:22.697Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T02:29:35.657Z",
+     "lon": 28.1314,
+     "lat": 36.81077
+    },
+    {
+     "at": "2022-06-22T02:29:41.417Z",
+     "lon": 28.13153,
+     "lat": 36.81027
+    },
+    {
+     "at": "2022-06-22T02:29:47.177Z",
+     "lon": 28.1314,
+     "lat": 36.81077
+    },
+    {
+     "at": "2022-06-22T02:30:00.137Z",
+     "lon": 28.13108,
+     "lat": 36.81188
+    },
+    {
+     "at": "2022-06-22T02:30:03.942Z",
+     "lon": 28.13104,
+     "lat": 36.81221
+    },
+    {
+     "at": "2022-06-22T02:30:25.028Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T02:31:52.662Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T02:32:46.045Z",
+     "lon": 28.13849,
+     "lat": 36.8245
+    },
+    {
+     "at": "2022-06-22T02:33:39.428Z",
+     "lon": 28.1373,
+     "lat": 36.81997
+    },
+    {
+     "at": "2022-06-22T02:35:07.062Z",
+     "lon": 28.13262,
+     "lat": 36.81355
+    },
+    {
+     "at": "2022-06-22T02:35:27.942Z",
+     "lon": 28.13099,
+     "lat": 36.81227
+    },
+    {
+     "at": "2022-06-22T02:41:27.942Z",
+     "lon": 28.24505,
+     "lat": 36.86159
+    }
+   ]
+  }
+ ]
+}

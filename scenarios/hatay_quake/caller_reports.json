@@ -1,0 +1,501 @@
+{
+ "metadata": {
+  "record": "CallerReport",
+  "schema_version": "0.2.0",
+  "synthetic": true,
+  "_status": "DRAFT: the Turkish texts were written by a non-native speaker and have not been checked by a Turkish speaker",
+  "note": "SYNTHETIC calls and texts written for practice. No real caller and no real building."
+ },
+ "records": [
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-001",
+   "reported_at": "2023-02-09T15:32:00Z",
+   "place": {
+    "lon": 36.14774,
+    "lat": 36.19924,
+    "label": "Oluk Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "life_threat",
+   "urgency_reasons": [
+    "building collapsed in an aftershock",
+    "people trapped",
+    "voices heard"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 3,
+   "channel": "voice",
+   "summary": "Artçı sarsıntıda hasarlı bina çöktü. İçeriden ses geliyor, eşya almaya giren üç kişi vardı.",
+   "summary_en": "A damaged building came down in an aftershock. Voices from inside; three people had gone in to fetch belongings.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:32:00Z",
+   "received_at": "2023-02-09T15:32:00Z",
+   "people": {
+    "total": 3,
+    "trapped": 3,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "collapse"
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-005",
+   "reported_at": "2023-02-09T15:34:00Z",
+   "place": {
+    "lon": 36.151,
+    "lat": 36.19592,
+    "label": "Kapalı Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "life_threat",
+   "urgency_reasons": [
+    "fire in a tent",
+    "children",
+    "burns"
+   ],
+   "hazard": "fire",
+   "people_at_risk": 2,
+   "channel": "voice",
+   "summary": "Çadırda soba devrildi, çadır yanıyor. İki çocuk yanık, yan çadırlara sıçramak üzere.",
+   "summary_en": "A stove fell over in a tent and the tent is burning. Two children have burns; it is about to spread to the next tents.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:34:00Z",
+   "received_at": "2023-02-09T15:34:00Z",
+   "people": {
+    "total": 2,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   }
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-002",
+   "reported_at": "2023-02-09T15:37:00Z",
+   "place": {
+    "lon": 36.14738,
+    "lat": 36.19914,
+    "label": "Oluk Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "life_threat",
+   "urgency_reasons": [
+    "building collapsed in an aftershock",
+    "people trapped"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 3,
+   "channel": "whatsapp",
+   "summary": "Kardeşim ve iki komşumuz binadaydı. Seslerini duyuyoruz ama ulaşamıyoruz.",
+   "summary_en": "Caller's brother and two neighbours were in the building. They can be heard but not reached.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:37:00Z",
+   "received_at": "2023-02-09T15:37:00Z",
+   "people": {
+    "total": 3,
+    "trapped": 3,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "collapse"
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-006",
+   "reported_at": "2023-02-09T15:39:00Z",
+   "place": {
+    "lon": 36.15114,
+    "lat": 36.19601,
+    "label": "Kapalı Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "urgent",
+   "urgency_reasons": [
+    "fire in a tent",
+    "gas cylinders nearby"
+   ],
+   "hazard": "fire",
+   "people_at_risk": 0,
+   "channel": "voice",
+   "summary": "Yangının yanında tüpler var. İnsanları uzaklaştırıyoruz ama söndüremiyoruz.",
+   "summary_en": "There are gas cylinders next to the fire. People are being moved away but the fire cannot be put out.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:39:00Z",
+   "received_at": "2023-02-09T15:39:00Z",
+   "people": {
+    "total": 0,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   }
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-007",
+   "reported_at": "2023-02-09T15:42:00Z",
+   "place": {
+    "lon": 36.15608,
+    "lat": 36.19032,
+    "label": "Sümbül Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "urgent",
+   "urgency_reasons": [
+    "dialysis patient",
+    "missed treatment",
+    "cannot walk"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 1,
+   "channel": "voice",
+   "summary": "Babam diyaliz hastası, üç gündür diyalize giremedi. Bilinci bulanık, yürüyemiyor.",
+   "summary_en": "Caller's father is a dialysis patient and has missed three days of treatment. He is confused and cannot walk.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:42:00Z",
+   "received_at": "2023-02-09T15:42:00Z",
+   "people": {
+    "total": 1,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 1,
+    "unresponsive": 0,
+    "dead": 0
+   }
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-008",
+   "reported_at": "2023-02-09T15:45:00Z",
+   "place": {
+    "lon": 36.15288,
+    "lat": 36.2007,
+    "label": "Işık 1 Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "urgent",
+   "urgency_reasons": [
+    "injured person",
+    "heavy bleeding"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 1,
+   "channel": "whatsapp",
+   "summary": "Duvardan düşen parça bir adamın bacağına geldi. Çok kan kaybediyor, bez bastırıyoruz.",
+   "summary_en": "A piece of a wall fell on a man's leg. He is losing a lot of blood; they are pressing a cloth on it.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:45:00Z",
+   "received_at": "2023-02-09T15:45:00Z",
+   "people": {
+    "total": 1,
+    "trapped": 0,
+    "injured": 1,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   }
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-010",
+   "reported_at": "2023-02-09T15:50:00Z",
+   "place": {
+    "lon": 36.14595,
+    "lat": 36.19458,
+    "label": "Atatürk 1 Caddesi, Defne"
+   },
+   "language": "tr",
+   "urgency": "urgent",
+   "urgency_reasons": [
+    "building leaning",
+    "people sheltering below"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 4,
+   "channel": "voice",
+   "summary": "Yan yatmış bina sokağa doğru eğildi. Altında dört kişi ateş yakmış oturuyor, kalkmıyorlar.",
+   "summary_en": "A leaning building hangs over the street. Four people sit by a fire below it and will not move.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:50:00Z",
+   "received_at": "2023-02-09T15:50:00Z",
+   "people": {
+    "total": 4,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "damage"
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-011",
+   "reported_at": "2023-02-09T15:54:00Z",
+   "place": {
+    "lon": 36.15768,
+    "lat": 36.20291,
+    "label": "Çeşme 1 Sokak, Defne"
+   },
+   "language": "en",
+   "urgency": "urgent",
+   "urgency_reasons": [
+    "gas smell",
+    "damaged building"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 0,
+   "channel": "voice",
+   "summary": "There is a strong smell of gas from a cracked building next to our tents. Nobody is inside.",
+   "summary_en": "Strong smell of gas from a cracked building next to tents. Nobody is inside.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:54:00Z",
+   "received_at": "2023-02-09T15:54:00Z",
+   "people": {
+    "total": 0,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "damage"
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-003",
+   "reported_at": "2023-02-09T15:56:00Z",
+   "place": {
+    "lon": 36.14748,
+    "lat": 36.19931,
+    "label": "Oluk Sokak, Defne"
+   },
+   "language": "en",
+   "urgency": "life_threat",
+   "urgency_reasons": [
+    "people trapped",
+    "one person pulled out injured"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 2,
+   "channel": "voice",
+   "summary": "We got one man out, his arm is crushed. Two more are still under the slab and answering us.",
+   "summary_en": "One man pulled out with a crushed arm. Two more are under a slab and answering.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T15:56:00Z",
+   "received_at": "2023-02-09T15:56:00Z",
+   "people": {
+    "total": 2,
+    "trapped": 2,
+    "injured": 1,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "collapse"
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-009",
+   "reported_at": "2023-02-09T16:01:00Z",
+   "place": {
+    "lon": 36.15294,
+    "lat": 36.20092,
+    "label": "Işık 1 Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "urgent",
+   "urgency_reasons": [
+    "injured person",
+    "bleeding slowed"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 1,
+   "channel": "voice",
+   "summary": "Kanama azaldı ama adam üşüyor ve titriyor. Araç sokağa girebilir mi?",
+   "summary_en": "The bleeding has slowed but the man is cold and shaking. Asks whether a vehicle can enter the street.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T16:01:00Z",
+   "received_at": "2023-02-09T16:01:00Z",
+   "people": {
+    "total": 1,
+    "trapped": 0,
+    "injured": 1,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   }
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-012",
+   "reported_at": "2023-02-09T16:05:00Z",
+   "place": {
+    "lon": 36.1432,
+    "lat": 36.20521,
+    "label": "Şht. Ahmet Sümer Caddesi, Defne"
+   },
+   "language": "tr",
+   "urgency": "routine",
+   "urgency_reasons": [
+    "cracks in the building",
+    "asks whether it is safe"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 0,
+   "channel": "sms",
+   "summary": "Evimizden ilaç almak istiyoruz. Bina çatlak. Girmek güvenli mi?",
+   "summary_en": "They want to fetch medicine from their home. The building is cracked. Asks whether it is safe to go in.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T16:05:00Z",
+   "received_at": "2023-02-09T16:05:00Z",
+   "people": {
+    "total": 0,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "damage"
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-013",
+   "reported_at": "2023-02-09T16:12:00Z",
+   "place": {
+    "lon": 36.14014,
+    "lat": 36.18877,
+    "label": "Şeyh Dahir Caddesi, Defne"
+   },
+   "language": "tr",
+   "urgency": "routine",
+   "urgency_reasons": [
+    "information request"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 0,
+   "channel": "sms",
+   "summary": "Çadır ve su nereden alınıyor? Dört aileyiz, dışarıdayız.",
+   "summary_en": "Asks where tents and water are handed out. Four families, outdoors.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T16:12:00Z",
+   "received_at": "2023-02-09T16:12:00Z",
+   "people": {
+    "total": 0,
+    "trapped": 0,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   }
+  },
+  {
+   "schema_version": "0.2.0",
+   "id": "practice-hatay-call-004",
+   "reported_at": "2023-02-09T16:25:00Z",
+   "place": {
+    "lon": 36.14778,
+    "lat": 36.19924,
+    "label": "Oluk Sokak, Defne"
+   },
+   "language": "tr",
+   "urgency": "life_threat",
+   "urgency_reasons": [
+    "people trapped",
+    "heavy machine needed"
+   ],
+   "hazard": "earthquake",
+   "people_at_risk": 2,
+   "channel": "sms",
+   "summary": "Elle kaldıramıyoruz, döşeme çok ağır. İş makinesi lazım. Sokağın alt tarafı molozla kapalı.",
+   "summary_en": "The slab is too heavy to lift by hand; a machine is needed. The lower end of the street is closed by rubble.",
+   "confirmed_by_operator": false,
+   "synthetic": true,
+   "source": "joint dashboard practice data (invented calls)",
+   "source_url": "https://example.org/synthetic",
+   "license": "CC0-1.0 (synthetic)",
+   "fetched_at": "2026-11-14T18:51:11Z",
+   "observed_at": "2023-02-09T16:25:00Z",
+   "received_at": "2023-02-09T16:25:00Z",
+   "people": {
+    "total": 2,
+    "trapped": 2,
+    "injured": 0,
+    "cannot_walk": 0,
+    "unresponsive": 0,
+    "dead": 0
+   },
+   "hazard_subtype": "collapse"
+  }
+ ]
+}
