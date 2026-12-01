@@ -15,6 +15,7 @@ not the source.
 |---|---|
 | Wildfire Marmaris (June 2022 replay) | Works. Fire data and streets are real; caller reports are synthetic. |
 | Earthquake Hatay (Defne, 9 Feb 2023 practice) | Works. Road results are the drone team's model output; calls are invented. |
+| Flood Thessaly (Storm Daniel, 6–10 Sep 2023 practice) | Works. Water and closed roads from Copernicus EMS satellite maps (EMSR692); gauge readings and calls are practice data. |
 | Live calls | Empty. It needs the team's hub and voice agent, which are not part of this build. |
 
 Without the hub, decisions stay in the browser tab and are lost on reload.
@@ -25,4 +26,5 @@ Without the hub, decisions stay in the browser tab and are lost on reload.
 - Fire detections: NASA FIRMS (VIIRS, MODIS); Copernicus Sentinel-2 and Sentinel-3 data (2022).
 - Weather: Open-Meteo.com (CC BY 4.0).
 - Hatay drone photo map: "Hatay - Defne - Elektrik Mah." by Help.NGO via OpenAerialMap (CC BY 4.0).
+- Flood extent: Copernicus Emergency Management Service (EMSR692), © European Union. Gauge places and peaks: Dimitriou et al. 2024 (Water 16, 980).
 - Icons: Material Symbols (Apache-2.0). Look: Astro UXDS (MIT). Font: Roboto.

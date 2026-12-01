@@ -46,7 +46,8 @@
         "street_photos": "hatay_quake/photos/index.json",
         "practice_roads": "hatay_quake/practice/roads.json",
         "practice_photos": "hatay_quake/practice/photos/index.json",
-        "buildings": "hatay_quake/buildings.geojson"
+        "buildings": "hatay_quake/buildings.geojson",
+        "weather": "hatay_quake/weather.json"
       },
       "onset": {
         "at": "2023-02-06T01:17:00Z",
@@ -60,6 +61,35 @@
         "note": "Fire brigade headquarters, placed from its published address, not surveyed (hub/stations/hatay_fire_addresses.csv)."
       },
       "struck_at": "2023-02-06T01:17:00Z"
+    },
+    {
+      "id": "thessaly_flood_2023",
+      "mode": "flood",
+      "label": "Flood Thessaly",
+      "title": "Thessaly floods practice (Storm Daniel, 6-10 September 2023)",
+      "status_line": "Water and closed roads: Copernicus EMS satellite maps (EMSR692). Practice: the calls are invented",
+      "center": [
+        22.06,
+        39.53
+      ],
+      "zoom": 10.2,
+      "start": "2023-09-06T03:00:00Z",
+      "end": "2023-09-10T12:00:00Z",
+      "initial": "2023-09-06T07:00:00Z",
+      "timezone": "Europe/Athens",
+      "files": {
+        "caller_reports": "thessaly_flood_2023/caller_reports.json",
+        "street_access": "thessaly_flood_2023/street_access.geojson",
+        "responders": "thessaly_flood_2023/responders.json",
+        "flood_extent": "thessaly_flood_2023/flood_extent.geojson",
+        "gauges": "thessaly_flood_2023/gauges.json",
+        "weather": "thessaly_flood_2023/weather.json"
+      },
+      "onset": {
+        "at": "2023-09-05T06:30:00Z",
+        "what": "the first floods",
+        "note": "Storm Daniel's first floods, in Volos, about 09:30 Greek time on 5 September (the 112 message to Volos residents, en.protothema.gr 5 Sep 2023). The plain around Palamas and Karditsa flooded in the night of 6-7 September."
+      }
     },
     {
       "id": "city_live",
